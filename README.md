@@ -19,4 +19,4 @@ Install `ffmpeg` and Tkinter support (Debian/Ubuntu example):
 sudo apt update
 sudo apt install -y ffmpeg python3-tk python3-venv
 Currently on Linux is supported 
-![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
+
