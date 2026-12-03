@@ -1,3 +1,4 @@
+<img width="824" height="738" alt="Screenshot_2026-12-03_14-28-52" src="https://github.com/user-attachments/assets/bbcea65e-181f-44c3-948c-d13080b6479f" />
 # Mpmax
 An mp3 file utility written in Python
 ## Tools Included
